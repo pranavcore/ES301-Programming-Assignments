@@ -1,0 +1,42 @@
+BIODIVERSITY ASSESSMENT AND CONSERVATION ANALYSIS
+
+Data source (1=Sample dataset, 2=Enter my own data): 1
+
+BIODIVERSITY DATABASE
+----------------------------------------------------------------
+Species                     Type      Category        Population
+----------------------------------------------------------------
+Neem                        Plant     Common                 120
+Banyan                      Plant     Common                  18
+Tulsi                       Plant     Common                  85
+Red Sanders                 Plant     Endangered               9
+Neelakurinji                Plant     Endemic                 60
+Indian Peafowl              Animal    Common                  42
+House Sparrow               Animal    Common                 150
+Asian Elephant              Animal    Endangered               6
+Lion-tailed Macaque         Animal    Endangered              14
+Malabar Giant Squirrel      Animal    Endemic                 22
+----------------------------------------------------------------
+
+POPULATION ANALYSIS
+Total number of species : 10
+Total population        : 526
+Common     : 5 species (50.00%), 415 individuals
+Endangered : 3 species (30.00%), 29 individuals
+Endemic    : 2 species (20.00%), 82 individuals
+Lowest population       : Asian Elephant (6)
+Endangered species      : 30.00%
+
+CONSERVATION REPORT
+Endangered: Red Sanders, Asian Elephant, Lion-tailed Macaque
+  - Protect habitats and corridors, and strengthen anti-poaching patrols.
+  - Support captive breeding and release where numbers are critical.
+  - Stop illegal felling; conserve seeds in seed banks and botanical gardens.
+Endemic: Neelakurinji, Malabar Giant Squirrel
+  - Protect the native range and control invasive species there.
+Low population (below 20): Banyan, Red Sanders, Asian Elephant, Lion-tailed Macaque
+  - Survey these species regularly and find the cause of low numbers.
+General
+  - Repeat the survey every season and involve the local community.
+
+Database saved as biodiversity_database.csv

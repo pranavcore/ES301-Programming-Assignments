@@ -1,0 +1,76 @@
+ENVIRONMENTAL POLLUTION MONITORING AND ANALYSIS
+
+Number of sites (1-5): 3
+
+Site 1
+  Site name: Residential
+  AQI (0-500): 85
+  Water pH (0-14): 7.2
+  Turbidity (NTU): 3.5
+  Dissolved oxygen (mg/L): 6.8
+  Noise level (dB): 52
+  Permissible noise limit (dB): 55
+
+Site 2
+  Site name: Industrial
+  AQI (0-500): 265
+  Water pH (0-14): 5.9
+  Turbidity (NTU): 14
+  Dissolved oxygen (mg/L): 3.2
+  Noise level (dB): 82
+  Permissible noise limit (dB): 75
+
+Site 3
+  Site name: Commercial
+  AQI (0-500): 140
+  Water pH (0-14): 7.8
+  Turbidity (NTU): 6
+  Dissolved oxygen (mg/L): 5.5
+  Noise level (dB): 71
+  Permissible noise limit (dB): 65
+
+POLLUTION ANALYSIS REPORT
+
+SITE: Residential
+------------------------------------------------------------------------
+Parameter           Reading       Limit        Index   Status
+------------------------------------------------------------------------
+Air (AQI)           85            <= 100        0.85   Satisfactory
+Water pH            7.2           6.5-8.5       0.30   Normal
+Turbidity           3.5 NTU       <= 5          0.70   Within limit
+Dissolved oxygen    6.8 mg/L      >= 5          0.74   Within limit
+Noise               52 dB         <= 55         0.95   Within limit
+All parameters are within limits. Closest to its limit: Noise
+
+SITE: Industrial
+------------------------------------------------------------------------
+Parameter           Reading       Limit        Index   Status
+------------------------------------------------------------------------
+Air (AQI)           265           <= 100        2.65   Poor
+Water pH            5.9           6.5-8.5       1.60   Too acidic
+Turbidity           14 NTU        <= 5          2.80   Too high
+Dissolved oxygen    3.2 mg/L      >= 5          1.56   Too low
+Noise               82 dB         <= 75         1.09   Exceeds by 7 dB
+Most polluted parameter: Turbidity
+
+SITE: Commercial
+------------------------------------------------------------------------
+Parameter           Reading       Limit        Index   Status
+------------------------------------------------------------------------
+Air (AQI)           140           <= 100        1.40   Moderate
+Water pH            7.8           6.5-8.5       0.30   Normal
+Turbidity           6 NTU         <= 5          1.20   Too high
+Dissolved oxygen    5.5 mg/L      >= 5          0.91   Within limit
+Noise               71 dB         <= 65         1.09   Exceeds by 6 dB
+Most polluted parameter: Air (AQI)
+
+Highest pollution index overall: Turbidity at Industrial (2.80)
+
+PREVENTION AND CONTROL MEASURES
+- Air (AQI) (Industrial, Commercial): Use public transport and cleaner fuels, control dust and stop open burning.
+- Water pH (Industrial): Neutralise industrial effluent before discharge and find the source.
+- Turbidity (Industrial, Commercial): Prevent soil erosion; use sedimentation and filtration.
+- Dissolved oxygen (Industrial): Treat sewage before discharge, cut fertiliser runoff and aerate the water.
+- Noise (Industrial, Commercial): Restrict horns and loudspeakers, add tree belts or barriers, maintain machines.
+
+Chart saved as pollution_chart.png

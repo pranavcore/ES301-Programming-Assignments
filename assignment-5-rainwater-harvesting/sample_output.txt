@@ -1,0 +1,23 @@
+RAINWATER HARVESTING AND WATER CONSERVATION CALCULATOR
+
+Rooftop area (m2): 5000
+Annual rainfall (mm): 800
+Collection efficiency (decimal, e.g. 0.8): 0.8
+Number of people: 500
+Daily water use per person (litres): 45
+
+============================================================
+                          RESULTS
+============================================================
+Rainwater harvested per year    :     3,200.00 m3
+                                     3,200,000 litres
+Annual water demand             :     8,212.50 m3
+Demand met by rainwater         :        38.96 %
+Mains/groundwater saved         :     3,200.00 m3
+Days of demand covered          :          142 days
+Shortfall from other sources    :     5,012.50 m3
+
+WATER CONSERVATION MEASURES
+- Rainwater covers less than half of demand, so reduce use and reuse greywater.
+- Install a first-flush diverter and filter, and keep storage tanks covered.
+- Repair leaking taps and pipes promptly.

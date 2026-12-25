@@ -1,0 +1,39 @@
+ECOSYSTEM ANALYSIS: FOOD CHAIN AND ENERGY FLOW
+
+Forest - energy at producer level (kcal/m2/year): 20000
+Grassland - energy at producer level (kcal/m2/year): 8000
+
+FOREST ECOSYSTEM (energy in kcal/m2/year)
+------------------------------------------------------------------------------
+Trophic level              Available   Transferred          Lost  % of initial
+------------------------------------------------------------------------------
+Producers                  20,000.00      2,000.00     18,000.00        100.00
+Primary consumers           2,000.00        200.00      1,800.00         10.00
+Secondary consumers           200.00         20.00        180.00          1.00
+Tertiary consumers             20.00          0.00         20.00          0.10
+------------------------------------------------------------------------------
+Total energy lost: 20,000.00
+
+GRASSLAND ECOSYSTEM (energy in kcal/m2/year)
+------------------------------------------------------------------------------
+Trophic level              Available   Transferred          Lost  % of initial
+------------------------------------------------------------------------------
+Producers                   8,000.00        800.00      7,200.00        100.00
+Primary consumers             800.00         80.00        720.00         10.00
+Secondary consumers            80.00          8.00         72.00          1.00
+Tertiary consumers              8.00          0.00          8.00          0.10
+------------------------------------------------------------------------------
+Total energy lost: 8,000.00
+
+COMPARISON OF FOREST AND GRASSLAND
+------------------------------------------------------------------------------
+Trophic level                   Forest       Grassland      Difference
+------------------------------------------------------------------------------
+Producers                    20,000.00        8,000.00       12,000.00
+Primary consumers             2,000.00          800.00        1,200.00
+Secondary consumers             200.00           80.00          120.00
+Tertiary consumers               20.00            8.00           12.00
+------------------------------------------------------------------------------
+Forest has 2.50 times the energy of Grassland at every trophic level.
+
+Chart saved as energy_flow_chart.png
